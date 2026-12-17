@@ -1,4 +1,4 @@
-"""Write one short text to the boss after waking up two hours late.
+"""Two Hours Late: one perfect excuse, texted to the boss.
 
 The message is framed as a real panicked text (apology, just woke up,
 on my way now) with one original, boss-specific joke in the middle:
